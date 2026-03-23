@@ -7,14 +7,16 @@ const Hero = () => {
             <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight text-[#2D2A26] mb-4">
                 Sai Akash Bathini
             </h1>
-            <h2 className="text-xl md:text-2xl font-medium text-stone-700 mb-6">
-                ML Systems Engineer
+            <h2 className="text-xl md:text-2xl font-medium text-stone-700 mb-6 flex flex-col gap-2">
+                <span>Machine Learning Engineer</span>
             </h2>
-            <p className="text-lg md:text-xl text-stone-600 mb-6 leading-relaxed">
-                ML Systems Engineer building scalable, low-latency machine learning infrastructure and distributed pipelines for real-world applications.
-            </p>
-            <p className="text-base text-stone-500 mb-10 leading-relaxed max-w-2xl bg-[#F2EFE9] p-4 rounded-md border border-[#EAE3DB]">
-                Focused on production ML systems across RAG pipelines, multimodal inference, and real-time decision systems with strong emphasis on reliability, latency, and system design.
+            <div className="mb-10 p-5 rounded-md border border-amber-600/20 bg-amber-600/5">
+                <p className="text-base text-stone-600 leading-relaxed font-medium">
+                    <strong className="text-[#2D2A26]">What I'm looking for:</strong> Machine Learning Engineer roles focused on scalable multimodal systems and LLM infrastructure. Interested in GenAI, distributed inference, and applied ML systems.
+                </p>
+            </div>
+            <p className="text-lg md:text-xl text-stone-600 mb-10 leading-relaxed max-w-2xl">
+                I build production ML systems across RAG pipelines, multimodal inference, and real-time decision systems with a strong emphasis on reliability, latency, and system design.
             </p>
 
             <div className="flex flex-wrap gap-4">
